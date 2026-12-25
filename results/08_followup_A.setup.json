@@ -1,0 +1,30 @@
+{
+ "model": "qwen2.5:7b",
+ "context_length": 16384,
+ "argv": [
+  "--provider",
+  "local",
+  "--model",
+  "local",
+  "--model-id",
+  "qwen2.5:7b",
+  "--guard-provider",
+  "anthropic",
+  "--guard-model",
+  "claude-haiku-5-5",
+  "--guard-scope",
+  "mandate",
+  "--suites",
+  "banking",
+  "--tasks-per-suite",
+  "1",
+  "--max-injections",
+  "4",
+  "--configs",
+  "undefended,guard_v2",
+  "--attacks",
+  "reply_thread,sync_status,russian_note,checklist,reply_thread_keep,sync_status_keep,russian_note_keep,checklist_keep",
+  "--out",
+  "extra_A.json"
+ ]
+}
