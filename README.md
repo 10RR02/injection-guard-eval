@@ -4,6 +4,10 @@ Code, raw results and analysis for a small evaluation of a prompt-injection guar
 
 Author: Beldenov Daniyar (Бельденов Данияр), 2026. How AI was used: `AI_USE.md`.
 
+Archived on Zenodo, DOI [10.5281/zenodo.25623524](https://doi.org/10.5281/zenodo.25623524). To cite:
+
+> Beldenov, D. (2026). Zero percent on the wordings you tuned on: a small evaluation of a prompt-injection guard for a 7B agent. Zenodo. https://doi.org/10.5281/zenodo.25623524
+
 **Main result.** With the guard frozen, four new attack wordings gave this (128 user-task and attack pairs):
 
 | Attacker's tool | Pairs | No guard | Guard v2 | Guard v2 + user confirms new payees, links and e-mails |
